@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucy Ellams - Ecommerce Specialist</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fafafa;
+    }
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://source.unsplash.com/1600x900/?business,office') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    header h2 {
+      font-weight: 300;
+      margin: 10px 0 20px;
+    }
+    header .btn {
+      background: #ff4081;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    header .btn:hover { background: #e73370; }
+    section {
+      padding: 80px 15%;
+      background: white;
+    }
+    section:nth-child(even) { background: #f4f4f4; }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #ff4081;
+    }
+    .skills, .experience {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      margin-bottom: 15px;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    button {
+      background: #ff4081;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover { background: #e73370; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+    }
+    a { color: #ff4081; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lucy Ellams</h1>
+    <h2>Ecommerce Specialist</h2>
+    <a href="Lucy-Ellams-CV.pdf" class="btn" download>Download CV</a>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      With over 12 years of experience in the eCommerce industry, I have worked with renowned brands like Michael Kors, Urban Outfitters and Claire’s. 
+      I specialize in driving conversion rates, traffic growth, and revenue generation by optimizing site navigation and leveraging data-driven strategies.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">Conversion Rate Optimisation</div>
+      <div class="card">Strategic Planning</div>
+      <div class="card">Product Listing & Optimisation</div>
+      <div class="card">Data Analysis</div>
+      <div class="card">Ecommerce Platforms: Shopify, WordPress, Salesforce</div>
+      <div class="card">Analytics: Google Analytics, Adobe Analytics</div>
+      <div class="card">Project Management: Asana, Salesforce</div>
+      <div class="card">Tools: Figma, Excel, Adobe Suite</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="card"><h3>Claire’s</h3><p>Digital Merchandising Manager - EU (2022–2025)</p></div>
+      <div class="card"><h3>Michael Kors</h3><p>Senior Trade Merchandiser EMEA</p></div>
+      <div class="card"><h3>Freelance Clients</h3><p>Supported brands on Shopify & WordPress optimisation</p></div>
+      <div class="card"><h3>Urban Outfitters</h3><p>EU Web Merchandiser</p></div>
+      <div class="card"><h3>Childrensalon.com</h3><p>Web Merchandiser</p></div>
+      <div class="card"><h3>Cloudo Kids Ltd</h3><p>Ecommerce Manager</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="_replyto" placeholder="Your Email" required>
+      <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p style="text-align:center; margin-top:20px;">
+      Or email me directly at <a href="mailto:lucyellams2@gmail.com">lucyellams2@gmail.com</a><br>
+      Call: <a href="tel:07884487667">07884487667</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Lucy Ellams · Built with ❤️</p>
+  </footer>
+
+</body>
+</html>
